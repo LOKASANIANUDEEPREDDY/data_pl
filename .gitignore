@@ -1,0 +1,8 @@
+target/
+**/target/
+dependency-reduced-pom.xml
+.idea/
+*.iml
+.DS_Store
+project/target/
+project/project/
